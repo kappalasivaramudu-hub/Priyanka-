@@ -1,0 +1,2 @@
+# Priyanka-
+Operatiors evolution 
